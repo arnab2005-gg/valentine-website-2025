@@ -86,8 +86,8 @@ Note: Make sure you're logged into your GitHub account. If you don't have one, y
 Here's what you can customize in `config.js`:
 ```javascript
 // Basic Information
-valentineName: "Jade"                    // Your Valentine's name
-pageTitle: "Will You Be My Valentine? 💝" // Browser tab title
+valentineName: "Leena"                    // Your Valentine's name
+pageTitle: "Will You Be My Valentine pwease? 💝" // Browser tab title
 
 // Floating Background Elements
 floatingEmojis: {
@@ -124,8 +124,8 @@ loveMessages: {
 
 // Final Celebration
 celebration: {
-    title: "Yay! I'm the luckiest person...",     // Celebration title
-    message: "Now come get your gift...",          // Celebration message
+    title: "Yay! I'm the luckiest person hehe...",     // Celebration title
+    message: "Now let's enjoy the week together in class 😔😭...",          // Celebration message
     emojis: "🎁💖🤗💝💋❤️💕"                        // Celebration emojis
 }
 
